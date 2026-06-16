@@ -3,7 +3,7 @@ pipeline {
 
     stages {
         stage('pull'){
-            step{
+            steps{
                 git branch: 'main', url: 'https://github.com/iamtruptimane/ChatBot-Deployment.git'
             }
         }
